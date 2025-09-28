@@ -1,0 +1,4 @@
+- [x] Import db.js in server.js to ensure DB connection on startup.
+- [x] Run the server (npm run dev) and check console logs for connection status.
+- [ ] If connection fails, verify SUPABASE_DB_URL in .env is correct.
+- [ ] If still issues, check Supabase database settings or network.
